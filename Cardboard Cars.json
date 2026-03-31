@@ -1,0 +1,1258 @@
+{
+  "firstLayout": "",
+  "gdVersion": {
+    "build": 262,
+    "major": 5,
+    "minor": 6,
+    "revision": 0
+  },
+  "properties": {
+    "adaptGameResolutionAtRuntime": true,
+    "antialiasingMode": "MSAA",
+    "antialisingEnabledOnMobile": false,
+    "folderProject": true,
+    "orientation": "default",
+    "packageName": "com.example.gamename",
+    "pixelsRounding": false,
+    "projectUuid": "55e9d26a-e712-44c0-b8ae-5c65a4e30df8",
+    "scaleMode": "linear",
+    "sizeOnStartupMode": "adaptWidth",
+    "templateSlug": "",
+    "version": "1.0.0",
+    "name": "Cardboard Cars",
+    "description": "Make Cars Out Random Stuff!",
+    "author": "",
+    "windowWidth": 1280,
+    "windowHeight": 720,
+    "latestCompilationDirectory": "",
+    "maxFPS": 60,
+    "minFPS": 20,
+    "verticalSync": false,
+    "platformSpecificAssets": {
+      "android-icon-144": "",
+      "android-icon-192": "",
+      "android-icon-36": "",
+      "android-icon-48": "",
+      "android-icon-72": "",
+      "android-icon-96": "",
+      "android-windowSplashScreenAnimatedIcon": "",
+      "desktop-icon-512": "",
+      "ios-icon-100": "",
+      "ios-icon-1024": "",
+      "ios-icon-114": "",
+      "ios-icon-120": "",
+      "ios-icon-144": "",
+      "ios-icon-152": "",
+      "ios-icon-167": "",
+      "ios-icon-180": "",
+      "ios-icon-20": "",
+      "ios-icon-29": "",
+      "ios-icon-40": "",
+      "ios-icon-50": "",
+      "ios-icon-57": "",
+      "ios-icon-58": "",
+      "ios-icon-60": "",
+      "ios-icon-72": "",
+      "ios-icon-76": "",
+      "ios-icon-80": "",
+      "ios-icon-87": ""
+    },
+    "loadingScreen": {
+      "backgroundColor": 0,
+      "backgroundFadeInDuration": 0.2,
+      "backgroundImageResourceName": "Can.png",
+      "gdevelopLogoStyle": "light",
+      "logoAndProgressFadeInDuration": 0.2,
+      "logoAndProgressLogoFadeInDelay": 0,
+      "minDuration": 1.5,
+      "progressBarColor": 16777215,
+      "progressBarHeight": 20,
+      "progressBarMaxWidth": 200,
+      "progressBarMinWidth": 40,
+      "progressBarWidthPercent": 30,
+      "showGDevelopSplash": false,
+      "showProgressBar": true
+    },
+    "watermark": {
+      "placement": "bottom-left",
+      "showWatermark": false
+    },
+    "authorIds": [
+      "NvWHSOAfbjSEMVmpJP2hlMEpJX23"
+    ],
+    "authorUsernames": [
+      "MangoWorks"
+    ],
+    "categories": [],
+    "playableDevices": [
+      "mobile"
+    ],
+    "extensionProperties": [],
+    "platforms": [
+      {
+        "name": "GDevelop JS platform"
+      }
+    ],
+    "currentPlatform": "GDevelop JS platform"
+  },
+  "resources": {
+    "resources": [
+      {
+        "file": "assets/NewSprite.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Wheel.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Wheel",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite3",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite4",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/default.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "default",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite5",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Empty Arrow.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Empty Arrow.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Tank pack (80 assets)/PNG/Retina/27fd2b2820aaf548a1e0e436570394aee8bd5b8ac227baf52393f1bb0e19b5de_Empty Arrow.png",
+          "name": "Empty Arrow.png"
+        }
+      },
+      {
+        "file": "assets/Wheel2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Wheel2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Wheel3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Wheel3",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Can.png.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Can.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/f1180e7e33227d5b129229eb1d412c5a2d741b863138cf7e7b36c955c66f5cca-Can.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/Wheel4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Wheel4",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Wheel5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Wheel5",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite6",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Flat Bar Red Fill Bar.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Flat Bar Red Fill Bar.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Resource bars/pixel art/212e9679eaae4753beaa5d595d7c80ea66df3235485c6a3963e88b0d936a1798_Flat Bar Red Fill Bar.png",
+          "name": "Flat Bar Red Fill Bar.png"
+        }
+      },
+      {
+        "file": "assets/Flat Bar White Border.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Flat Bar White Border.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Resource bars/pixel art/c090d31cafed0c8ef7bb4d5af75a7dbf7149bcc03a7d5d63ae997d59100e362e_Flat Bar White Border.png",
+          "name": "Flat Bar White Border.png"
+        }
+      },
+      {
+        "file": "assets/Shaded Red Fill Bar.png.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "Shaded Red Fill Bar.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Resource bars/96409107ae77918bbcde7a715c09e12b1b6c8ef16524b06b0d162955f1bd1a27_Shaded Red Fill Bar.png",
+          "name": "Shaded Red Fill Bar.png"
+        }
+      },
+      {
+        "file": "assets/Wood Bar Border.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Wood Bar Border.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Resource bars/5c3135f6fa8587da82ddea950881fc8b35d422bb806d9331f8b47fdc715ee76a_Wood Bar Border.png",
+          "name": "Wood Bar Border.png"
+        }
+      },
+      {
+        "file": "assets/Wood Bar Border.png2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "Wood Bar Border.png2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite7",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite8",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MaskingRenta-MAxjJ.otf",
+        "kind": "font",
+        "metadata": "",
+        "name": "MaskingRenta-MAxjJ.otf",
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/7c9ec4360a8c3bc6ae4d5605477d66e8b2a8a3d739101a9f86aa25940fc29439-MaskingRenta-MAxjJ.otf",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/default2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "default2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/default3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "default3",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/default4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "default4",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/default5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "default5",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/default6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "default6",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/default7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "default7",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/default8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "default8",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/default9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "default9",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/default10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "default10",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/default11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "default11",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/default12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "default12",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/default13.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "default13",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/default14.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "default14",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/default15.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "default15",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/default16.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "default16",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/LoadingScreenBackground.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "LoadingScreenBackground",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/1000002879.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "1000002879.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/e7346f65820743e7cec7049f7d486d5784f1cb40208cb0406a536fb1bb4942f8-1000002879.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/1000002880.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "1000002879",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite9",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/1000002879 (1).png.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "1000002879 (1).png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/79bb366d75adf8e5e5aef90c63e8e8ed9f7bbf73036f2df3b30a10bf64acd146-1000002879 (1).png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/1000002879 (1).png2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "1000002879 (1).png2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/1000002879 (1).png3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "1000002879 (1).png3",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/BG.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "BG",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/1000002879 (1).png4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "1000002879 (1).png4",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Sky.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Sky.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/d1943ad367a0c8e09f682d58a13ac662d66b88c82a3af12bb5c3552b9c07adc3-Sky.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/BG2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "BG2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite10",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite11",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite12",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/177376651268037435.png.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "177376651268037435.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/9dfcb86d26107a30fad4fffb418c44519d17c121fd41fd5f7b83bcfd25601d8b-177376651268037435.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/177376651268037435.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "177376651268037435",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/177376651268037440.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "177376651268037440",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Shaded Red Fill Bar.png2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "Shaded Red Fill Bar.png2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Line_p3 (1).webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "Line_p3 (1).webp",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/2899c80e03dc955fc5a01b4b5d5c001e4c5e6443b7800eb2f6a5b53245dea191-Line_p3 (1).webp",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/Line_p3 (1).webp2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "Line_p3 (1).webp2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Shaded Red Fill Bar.png3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "Shaded Red Fill Bar.png3",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite13.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite13",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite14.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite14",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite15.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite15",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite16.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite16",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox3",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox4",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox5",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox6",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox7",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox8",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox9",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox10",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox11",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox12",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox13.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox13",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox14.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox14",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox15.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox15",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox16.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox16",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/RewardBox17.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "RewardBox17",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/boxlong.png.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "boxlong.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/a69c2d25d35598476d3b5114e57dd8e5ff1f68cce590fd325e64e207e4200a0b-boxlong.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/crate.png.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "crate.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/3254284abd08b0ddd53d132be26b1c675d40f69e3b6f455607458fb83524d0fb-crate.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/lunchbozcx.png.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "lunchbozcx.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/2e0ea1b938099779188d3f156eac8b3eb887363c01850946ecfc765998a0d79b-lunchbozcx.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/safebox.png.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "safebox.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/d45cad254e5acd403c6d9913cb86a413a546013a31377bde8930d87543f3b862-safebox.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/Button.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Button.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/743a5ff10bf5aa2a8b4f9907fca1072ceb4513682256a06af7f78d91be0c7cf0-Button.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/Pizza.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Pizza.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/61c3b6284ff1fa2a5f2002362295c34c2cc1e81f7396843ed129bb9c203040ff-Pizza.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/Toilet.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Toilet.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/cdd5493a473132ea7cb0044f608f035b829b630e16cf4faf33b0da951330a7fe-Toilet.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/Basketball.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Basketball.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/939359127552509ec7650873d65940cd895d47b1a8507f4ab110ef580f304e93-Basketball.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/Bowlingball.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Bowlingball.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/510b63f1d16ca8bb49b6589004261f38ca5d0e0b0a442be53e6551f515c05ea9-Bowlingball.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/Donut.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Donut.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/b31702bfc32530ccb47bf509509289e0a905298d24d505209c50c89ff42388e6-Donut.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/Tennisball.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Tennisball.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/15c77db175d8605a139fef858c6e5325922fc21145dc813470397871bfa83602-Tennisball.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/view",
+        "kind": "audio",
+        "metadata": "",
+        "name": "view",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://drive.google.com/file/d/1WF6-_uDhZixFJaJoG3DWqqDI0kFBDus8/view",
+          "name": "url"
+        }
+      },
+      {
+        "file": "assets/Game audio OST Loop-01.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Game audio OST Loop-01.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/6611fbe5cdf91b7cbfc723f83da32edd9148afd379b46c4300361373b7c79eca-Game audio OST Loop-01.mp3",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/Minor crash 1.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Minor crash 1.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/68b7b61c162d1d0c4d93887c76caf2ed095b9c151613a37160688c5fa84c2d34-Minor crash 1.wav",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/Final Crash.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Final Crash.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/7ec4b89581be5d813c942cb416253bff4e2167a06b2f3e61c6e69af444b365e4-Final Crash.wav",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/engine accelerating.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "engine accelerating.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/635d9a1d2df112fab9e28a7c670a5a2579d05d26dcfa743d2ea81ed746c30f5b-engine accelerating.wav",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/start engine.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "start engine.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/d3a25109df2d17ca9595ed5ca5d626af46dee17066676ecd5240a33f662e2d18-start engine.wav",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/engine decelerating.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "engine decelerating.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/ffc12a77a7e8af955579e9a6d1559ce3f710a111d15492c37b2167deb7f223c5-engine decelerating.wav",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/garage music.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "garage music.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/9aa1ea66-648c-488a-a752-b0869465d28c/resources/5e3c676f6ef72287c15c5be814464eba4aa5e42c99931d27a09b271824114dd3-garage music.mp3",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/engine high rpm.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "engine high rpm.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Sfx Button start game.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Sfx Button start game.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Sfx Button.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Sfx Button.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Garage.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Garage.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/8125a429-1a13-463f-955b-be5e93298eee/resources/0b6e918301e161521d56ef041ce70d19c759528153363246ab8f32b78a589f99-Garage.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/TallBox.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "TallBox",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Garagewlight.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Garagewlight.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/8125a429-1a13-463f-955b-be5e93298eee/resources/dcb74b82409c8f237fadd1a4205581be97e86e1dba190c92af000f036de2f276-Garagewlight.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/Garagewlight2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Garagewlight",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/light.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "light.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/8125a429-1a13-463f-955b-be5e93298eee/resources/25a5f08dc18e228dd73375ef681a4fc21120cf21166b7bed6564c4088e9bfb2f-light.png",
+          "name": "cloud-project-resource"
+        }
+      },
+      {
+        "file": "assets/ground.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ground.png",
+        "smoothed": true,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://project-resources.gdevelop.io/8125a429-1a13-463f-955b-be5e93298eee/resources/fdcd59a837235c19047bc67d1c1a6c1ee57f35553a283cbc74d207a3e71ce151-ground.png",
+          "name": "cloud-project-resource"
+        }
+      }
+    ]
+  },
+  "objects": [],
+  "objectsFolderStructure": {
+    "folderName": "__ROOT"
+  },
+  "objectsGroups": [],
+  "variables": [
+    {
+      "name": "VehicleSpeed",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "WheelJoint",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "Best_Distance",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "Unlocked",
+      "type": "structure",
+      "children": [
+        {
+          "name": "Basketball",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "name": "BowlingBall",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "name": "Button",
+          "type": "boolean",
+          "value": true
+        },
+        {
+          "name": "CardboardBox",
+          "type": "boolean",
+          "value": true
+        },
+        {
+          "name": "Crate",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "name": "Donut",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "name": "Lunchbox",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "name": "Pizza",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "name": "Safebox",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "name": "Sodacan",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "name": "TallBox",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "name": "TennisBall",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "name": "ToiletPaper",
+          "type": "boolean",
+          "value": false
+        }
+      ]
+    }
+  ],
+  "layouts": [
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/game"
+    }
+  ],
+  "externalEvents": [],
+  "eventsFunctionsExtensions": [
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/sticker"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/choose"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/advancedjump"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/speedrestrictions"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/extendedmath"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/repeateveryxseconds"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/panelspritecontinuousbar"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/parallax"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/buttonstates"
+    }
+  ],
+  "externalLayouts": []
+}
